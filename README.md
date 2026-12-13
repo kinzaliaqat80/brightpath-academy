@@ -12,9 +12,7 @@ A dark, editorial online-course and coaching platform built as a single self-con
 
 ## Live demo
 
-GitHub Pages link to be added after publish.
-
-To publish: repository **Settings → Pages → Build and deployment → Deploy from a branch**, select the `main` branch and the root folder, then add the generated Pages URL here and in the repository About section.
+https://kinzaliaqat80.github.io/brightpath-academy/
 
 ## Screenshots
 
